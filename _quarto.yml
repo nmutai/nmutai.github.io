@@ -11,6 +11,7 @@ project:
     - site-information.qmd
   resources:
     - assets/noah-mutai-public-cv.pdf
+    - google3eac11f39c336b5c.html
 website:
   title: "Noah C. Mutai"
   description: "Academic website of Dr. Noah Cheruiyot Mutai, applied statistician and econometric researcher in Berlin, Germany."
