@@ -1,0 +1,61 @@
+---
+title: "Teaching"
+subtitle: "University-level quantitative education in Germany and Kenya"
+---
+
+My teaching emphasises mathematical understanding, real-world data, empirical reasoning and reproducible analysis. I teach undergraduate and postgraduate students across computer science, statistics, business, psychology, engineering and hospitality-related disciplines.
+
+## Berlin School of Business and Innovation
+
+::: {.eyebrow}
+2023–present · Selected modules
+:::
+
+| Module | Programme |
+|:---|:---|
+| Statistics for Data Analysis | BSc Computer Science and Digitization |
+| Mathematics for Computer Science | BSc Computer Science and Digitization |
+| Predictive Data Analysis for Business | BSc Business Management |
+| Data Mining for Marketers | BSc Business Management |
+| Numerical Methods | MSc Engineering Management |
+| Working with Data | MSc Sports Management |
+| Psychometrics and Data Analysis | BSc Psychology |
+| Business Decision Making for the Hospitality Industry | MA Tourism and Event Management |
+
+## Taita Taveta University
+
+::: {.eyebrow}
+2015–2023 · Selected postgraduate modules
+:::
+
+- Statistical Inference Theory
+- Nonparametric Regression Analysis
+- Design and Analysis of Sample Surveys
+- Fundamentals of R Programming
+- Demography and Vital Statistics
+- Sample Survey and Experimental Design
+- Data Visualization
+
+## Teaching approaches
+
+::: {.research-grid}
+::: {.research-card}
+### Applied quantitative methods
+
+Connect mathematical models to substantive questions and develop skills using real datasets.
+:::
+
+::: {.research-card}
+### Reproducible computing
+
+Use R, Python and documented analytical workflows to make results transparent.
+:::
+
+::: {.research-card}
+### Research supervision
+
+Support students in question formulation, methodology, data analysis and academic writing.
+:::
+:::
+
+[Contact me about teaching and supervision](contact.qmd){.primary-link}

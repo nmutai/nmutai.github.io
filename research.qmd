@@ -1,0 +1,89 @@
+---
+title: "Research"
+subtitle: "Statistical methods and empirical evidence for public policy"
+---
+
+My research focuses on the application and development of quantitative methods for understanding socioeconomic outcomes. I am particularly interested in reliable statistical inference when data are sparse, heterogeneous or affected by endogeneity.
+
+## Research themes
+
+::: {.research-grid}
+::: {.research-card}
+### Applied econometrics
+
+Panel data models, instrumental variables, two-stage least squares and difference-in-differences, with applications to economic and social policy.
+:::
+
+::: {.research-card}
+### Small area estimation
+
+Model-based estimation for small populations and geographic domains, combining survey and auxiliary information to improve precision.
+:::
+
+::: {.research-card}
+### Human capital and labour markets
+
+Returns to education, skill utilisation, labour-market outcomes and the role of institutions.
+:::
+
+::: {.research-card}
+### Welfare and institutional trust
+
+Subjective well-being, economic insecurity and institutional quality using comparative survey evidence.
+:::
+
+::: {.research-card}
+### Macroeconomics and development
+
+Public debt, trade, sustainable economic growth and macroeconomic vulnerability.
+:::
+
+::: {.research-card}
+### Statistical learning
+
+Predictive modelling, machine learning and reproducible analytical workflows in R and Python.
+:::
+:::
+
+## Research in progress
+
+The following are ongoing projects; no publication or acceptance status is implied.
+
+::: {.publication-list}
+::: {.publication-item}
+### Life satisfaction and institutional trust
+
+Instrumental-variable approaches to investigating the relationship between well-being and institutional trust using comparative survey data.
+:::
+
+::: {.publication-item}
+### Human capital, skill utilisation and earnings in Kenya
+
+Empirical analysis of the relationship between education, workplace skill utilisation and earnings.
+:::
+
+::: {.publication-item}
+### Employment disruption, trust and well-being
+
+Quasi-experimental research on employment disruption and reported well-being.
+:::
+
+::: {.publication-item}
+### Small-domain estimation for sparse macroeconomic panels
+
+Statistical approaches to improving estimation in data-limited macroeconomic settings.
+:::
+:::
+
+## Funding and research engagement
+
+- [German Academic Exchange Service (DAAD)](https://www.daad.de/en/): doctoral scholarship, 2018–2022, for research on small area estimation.
+- [National Research Fund (Kenya)](https://www.nrf.go.ke/): principal investigator, 2016–2017, for spatial statistical modelling.
+- [Taita Taveta University](https://www.ttu.ac.ke/): principal investigator, 2015–2016, for spatial approaches to disease mapping.
+- [International Centre for Migration Policy Development (ICMPD)](https://www.icmpd.org/): statistical consultancy through RegioTrade Consultants, 2022–2023.
+
+## Doctoral research
+
+[Estimating selected disaggregated socio-economic indicators using small area estimation techniques](https://refubium.fu-berlin.de/handle/fub188/38381). Doctoral dissertation, Freie Universität Berlin; repository publication, 2023.
+
+[Discuss research collaboration](contact.qmd){.primary-link}

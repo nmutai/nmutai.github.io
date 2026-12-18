@@ -1,0 +1,111 @@
+---
+title: "Dr. Noah Cheruiyot Mutai"
+subtitle: "Applied statistics · Econometrics · Quantitative policy research"
+description: "Researcher and university educator working at the intersection of statistical methodology, economics and public policy."
+---
+
+::: {.profile-grid}
+::: {.profile-main}
+::: {.eyebrow}
+Berlin, Germany · Academic researcher and educator
+:::
+
+Noah Cheruiyot Mutai is an applied statistician, econometric researcher and academic faculty member at the [Berlin School of Business and Innovation (BSBI)](https://www.berlinsbi.com/about-us/our-team/academic-faculty/dr-noah-cheruiyot-mutai), Germany. He holds a doctorate in Applied Statistics from [Freie Universität Berlin](https://www.fu-berlin.de/en/) and previously taught at [Taita Taveta University](https://www.ttu.ac.ke/), Kenya.
+
+His research combines statistical methodology, empirical economics and reproducible analysis to address questions in human capital development, labour markets, institutional trust, subjective well-being and sustainable economic development. He has particular interests in small area estimation, panel-data econometrics, causal inference and machine learning.
+
+Noah has more than a decade of university-level teaching and research experience across Germany and Kenya. He contributes to the academic community through research collaboration, dissertation supervision, editorial work and peer review.
+
+::: {.action-row}
+[Explore research](research.qmd){.primary-link}
+
+[Academic CV](cv.qmd){.secondary-link}
+:::
+:::
+
+::: {.profile-aside}
+## Academic profiles
+
+[Google Scholar](https://scholar.google.com/citations?user=VqdztK0AAAAJ&hl=en)
+
+[ORCID](https://orcid.org/0000-0001-9677-223X)
+
+[ResearchGate](https://www.researchgate.net/profile/Noah-Mutai-2)
+
+[OpenAlex](https://openalex.org/authors/A5052902237)
+
+[Institutional profile](https://www.berlinsbi.com/about-us/our-team/academic-faculty/dr-noah-cheruiyot-mutai)
+
+::: {.aside-rule}
+:::
+
+## Affiliations
+
+[Berlin School of Business and Innovation](https://www.berlinsbi.com/)  
+Current academic affiliation
+
+[Freie Universität Berlin](https://www.fu-berlin.de/en/)  
+Doctoral institution
+
+[Taita Taveta University](https://www.ttu.ac.ke/)  
+Former academic appointment
+:::
+:::
+
+## Selected research areas
+
+::: {.research-grid}
+::: {.research-card}
+### Applied econometrics
+
+Panel data, instrumental variables, quasi-experimental methods and policy evaluation.
+:::
+
+::: {.research-card}
+### Small area estimation
+
+Disaggregated socioeconomic indicators, survey statistics and model-based prediction.
+:::
+
+::: {.research-card}
+### Human capital & welfare
+
+Education, labour-market outcomes, institutional quality and subjective well-being.
+:::
+:::
+
+## Selected publications
+
+::: {.publication-list}
+::: {.publication-item}
+::: {.pub-meta}
+2026 · Economies
+:::
+
+[Human Capital Conversion and Institutional Quality in the European Union](https://doi.org/10.3390/economies14080302)
+
+Okpokiri, J. A., Jr., Mutai, N. C., Popoola, O. M. and Ejiofor, S.
+:::
+
+::: {.publication-item}
+::: {.pub-meta}
+2026 · Economies
+:::
+
+[Public Debt Sustainability in the Eurozone: An Empirical Assessment Using Macroeconomic Indicators](https://doi.org/10.3390/economies14020053)
+
+Mutai, N. C., Ibeh, L., Farag, K., Popoola, O. M. and Okpokiri, J. A., Jr.
+:::
+
+::: {.publication-item}
+::: {.pub-meta}
+2022 · AStA Wirtschafts- und Sozialstatistisches Archiv
+:::
+
+[Small area estimation of health insurance coverage for Kenyan counties](https://doi.org/10.1007/s11943-022-00312-8)
+
+Mutai, N. C.
+:::
+:::
+
+[View selected publications](publications.qmd){.text-link}

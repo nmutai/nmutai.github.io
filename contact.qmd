@@ -1,0 +1,32 @@
+---
+title: "Contact"
+subtitle: "Research collaboration, teaching and academic enquiries"
+---
+
+::: {.profile-grid}
+::: {.profile-main}
+### Academic contact
+
+**Dr. Noah Cheruiyot Mutai**  
+Berlin School of Business and Innovation (BSBI)  
+Berlin, Germany
+
+[noah.mutai@berlinsbi.com](mailto:noah.mutai@berlinsbi.com)
+
+[Institutional faculty profile](https://www.berlinsbi.com/about-us/our-team/academic-faculty/dr-noah-cheruiyot-mutai)
+
+I welcome enquiries concerning research collaboration, quantitative methods, statistical consulting, academic teaching and student supervision.
+:::
+
+::: {.profile-aside}
+## Academic networks
+
+[Google Scholar](https://scholar.google.com/citations?user=VqdztK0AAAAJ&hl=en)
+
+[ORCID](https://orcid.org/0000-0001-9677-223X)
+
+[ResearchGate](https://www.researchgate.net/profile/Noah-Mutai-2)
+
+[OpenAlex](https://openalex.org/authors/A5052902237)
+:::
+:::

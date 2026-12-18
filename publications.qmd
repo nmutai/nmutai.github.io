@@ -1,0 +1,89 @@
+---
+title: "Publications"
+subtitle: "Selected peer-reviewed journal articles and doctoral research"
+---
+
+For the full and most up-to-date publication record, please see [Google Scholar](https://scholar.google.com/citations?user=VqdztK0AAAAJ&hl=en), [ORCID](https://orcid.org/0000-0001-9677-223X) and [ResearchGate](https://www.researchgate.net/profile/Noah-Mutai-2).
+
+## 2026
+
+::: {.publication-list}
+::: {.publication-item}
+### [Human Capital Conversion and Institutional Quality in the European Union](https://doi.org/10.3390/economies14080302)
+
+Okpokiri, J. A., Jr., **Mutai, N. C.**, Popoola, O. M., and Ejiofor, S. (2026). *Economies*, 14(8), 302.
+
+[DOI: 10.3390/economies14080302](https://doi.org/10.3390/economies14080302){.doi-link}
+:::
+::: {.publication-item}
+### [Machine Learning for Predicting Bank Stability: Evidence from the Middle East & North Africa Region](https://doi.org/10.15388/Ekon.2026.105.2.3)
+
+Farag, K., Ibeh, L., and **Mutai, N.** (2026). *Ekonomika*, 105(2), 40–62.
+
+[DOI: 10.15388/Ekon.2026.105.2.3](https://doi.org/10.15388/Ekon.2026.105.2.3){.doi-link}
+:::
+::: {.publication-item}
+### [Public Debt Sustainability in the Eurozone: An Empirical Assessment Using Macroeconomic Indicators](https://doi.org/10.3390/economies14020053)
+
+**Mutai, N. C.**, Ibeh, L., Farag, K., Popoola, O. M., and Okpokiri, J. A., Jr. (2026). *Economies*, 14(2), 53.
+
+[DOI: 10.3390/economies14020053](https://doi.org/10.3390/economies14020053){.doi-link}
+:::
+:::
+
+## 2025
+
+::: {.publication-list}
+::: {.publication-item}
+### [AI Driven Fiscal Risk Assessment in the Eurozone: A Machine Learning Approach to Public Debt Vulnerability](https://doi.org/10.3390/fintech4030027)
+
+**Mutai, N. C.**, Farag, K., Ibeh, L., Chelabi, K., Cuong, N. M., and Popoola, O. M. (2025). *FinTech*, 4(3), 27.
+
+[DOI: 10.3390/fintech4030027](https://doi.org/10.3390/fintech4030027){.doi-link}
+:::
+:::
+
+## 2024
+
+::: {.publication-list}
+::: {.publication-item}
+### [Examining the sustainability of African debt owed to China in the context of debt-trap diplomacy](https://doi.org/10.1016/j.sciaf.2024.e02164)
+
+**Mutai, N. C.**, Cuong, N. M., Dervishaj, V., Kiarie, J. W., Misango, P., Ibeh, L., Popoola, O. M., and Lallmahamood, M. (2024). *Scientific African*, 24, e02164.
+
+[DOI: 10.1016/j.sciaf.2024.e02164](https://doi.org/10.1016/j.sciaf.2024.e02164){.doi-link}
+:::
+:::
+
+## 2023
+
+::: {.publication-list}
+::: {.publication-item}
+### [Estimating selected disaggregated socio-economic indicators using small area estimation techniques](https://refubium.fu-berlin.de/handle/fub188/38381)
+
+**Mutai, N. C.** (2023). Doctoral dissertation, Freie Universität Berlin. 
+
+[University repository](https://refubium.fu-berlin.de/handle/fub188/38381){.doi-link}
+:::
+:::
+
+## 2022
+
+::: {.publication-list}
+::: {.publication-item}
+### [Small area estimation of health insurance coverage for Kenyan counties](https://doi.org/10.1007/s11943-022-00312-8)
+
+**Mutai, N. C.** (2022). *AStA Wirtschafts- und Sozialstatistisches Archiv*, 16(3), 231–254.
+
+[DOI: 10.1007/s11943-022-00312-8](https://doi.org/10.1007/s11943-022-00312-8){.doi-link}
+:::
+::: {.publication-item}
+### [Estimating county-level overweight prevalence in Kenya using small area methodology](https://doi.org/10.37920/sasj.2022.56.1.1)
+
+**Mutai, N. C.** (2022). *South African Statistical Journal*, 56(1), 1–19.
+
+[DOI: 10.37920/sasj.2022.56.1.1](https://doi.org/10.37920/sasj.2022.56.1.1){.doi-link}
+:::
+:::
+
+[Explore ongoing research](research.qmd){.secondary-link}

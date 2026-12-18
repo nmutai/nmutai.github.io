@@ -1,0 +1,55 @@
+---
+title: "Curriculum vitae"
+subtitle: "Noah Cheruiyot Mutai · Academic profile"
+---
+
+[Download public CV (PDF)](assets/noah-mutai-public-cv.pdf){.primary-link}
+
+## Academic appointments
+
+::: {.timeline}
+::: {.timeline-entry}
+### Berlin School of Business and Innovation (BSBI), Germany
+
+**April 2023 – present** · Academic faculty
+
+Undergraduate and postgraduate teaching, curriculum development, dissertation supervision and research.
+:::
+::: {.timeline-entry}
+### Freie Universität Berlin, Germany
+
+**October 2018 – July 2022** · Doctoral researcher
+
+DAAD-supported doctoral research in small area estimation and disaggregated socioeconomic indicators.
+:::
+::: {.timeline-entry}
+### Taita Taveta University, Kenya
+
+**January 2015 – March 2023** · Assistant Lecturer
+
+Teaching, research, supervision and academic administration, including authorised doctoral study leave.
+:::
+::: {.timeline-entry}
+### Technical University of Kenya
+
+**2014 – 2015** · Sessional Assistant Lecturer
+:::
+:::
+
+## Education
+
+- **Dr. rer. pol., Applied Statistics** — [Freie Universität Berlin](https://www.fu-berlin.de/en/), Germany (2022). [Dissertation](https://refubium.fu-berlin.de/handle/fub188/38381).
+- **MSc, Applied Statistics** — Jomo Kenyatta University of Agriculture and Technology, Kenya (2013).
+- **BSc, Mathematics and Computer Science (First Class Honours)** — Jomo Kenyatta University of Agriculture and Technology, Kenya (2011).
+
+## Research and academic service
+
+- Research methods: panel data, causal inference, survey statistics, small area estimation and statistical learning.
+- Editor, *Health Policy and Technology*; peer reviewer for international scientific journals.
+- Editorial, teaching and supervision experience across undergraduate and postgraduate programmes.
+
+## Technical skills
+
+R, Python, SPSS, SQL and LaTeX; reproducible analytical workflows.
+
+[Selected publications](publications.qmd){.secondary-link}

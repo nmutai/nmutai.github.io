@@ -1,0 +1,50 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - index.qmd
+    - research.qmd
+    - publications.qmd
+    - teaching.qmd
+    - cv.qmd
+    - contact.qmd
+    - site-information.qmd
+  resources:
+    - assets/noah-mutai-public-cv.pdf
+website:
+  title: "Noah C. Mutai"
+  description: "Academic website of Dr. Noah Cheruiyot Mutai, applied statistician and econometric researcher in Berlin, Germany."
+  navbar:
+    background: "#142d46"
+    foreground: "#ffffff"
+    search: true
+    left:
+      - href: index.qmd
+        text: Home
+      - href: research.qmd
+        text: Research
+      - href: publications.qmd
+        text: Publications
+      - href: teaching.qmd
+        text: Teaching
+      - href: cv.qmd
+        text: CV
+      - href: contact.qmd
+        text: Contact
+  page-footer:
+    left: "© 2026 Noah Cheruiyot Mutai"
+    right:
+      - href: site-information.qmd
+        text: Site information
+      - href: https://orcid.org/0000-0001-9677-223X
+        text: ORCID
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: false
+    anchor-sections: false
+    page-layout: article
+    lang: en
+execute:
+  enabled: false
