@@ -24,7 +24,12 @@ Noah has more than a decade of university-level teaching and research experience
 :::
 
 ::: {.profile-aside}
+
+![](assets/profile.jpg){width=100% fig-alt="Dr. Noah Cheruiyot Mutai"} 
+
 ## Academic profiles
+
+[LinkedIn](https://www.linkedin.com/in/dr-noah-mutai/)
 
 [Google Scholar](https://scholar.google.com/citations?user=VqdztK0AAAAJ&hl=en)
 
@@ -33,6 +38,8 @@ Noah has more than a decade of university-level teaching and research experience
 [ResearchGate](https://www.researchgate.net/profile/Noah-Mutai-2)
 
 [OpenAlex](https://openalex.org/authors/A5052902237)
+
+
 
 [Institutional profile](https://www.berlinsbi.com/about-us/our-team/academic-faculty/dr-noah-cheruiyot-mutai)
 
